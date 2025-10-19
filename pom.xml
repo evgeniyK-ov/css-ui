@@ -24,6 +24,7 @@
     <gostech.mtm.checkstyle.version>3.0.0</gostech.mtm.checkstyle.version>
     <checkstyle-maven-plugin.version>3.3.1</checkstyle-maven-plugin.version>
     <mapstruct.version>1.6.0</mapstruct.version>
+    <vaaadin.version>24.9.3</vaaadin.version>
   </properties>
   <dependencies>
 
@@ -32,7 +33,11 @@
       <artifactId>common-base-api-servlet-starter</artifactId>
       <version>${common.css}</version>
     </dependency>
-
+    <dependency>
+      <groupId>com.vaadin</groupId>
+      <artifactId>vaadin-spring-boot-starter</artifactId>
+      <version>${vaaadin.version}</version>
+    </dependency>
 
     <dependency>
       <groupId>org.mapstruct</groupId>
